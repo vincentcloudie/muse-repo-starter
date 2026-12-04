@@ -1,0 +1,19 @@
+# heavy or disposable folders, never in git
+/asset/
+/download/
+/output/
+/bin/
+/tmp/
+
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# noise
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
