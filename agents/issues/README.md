@@ -1,1 +1,0 @@
-ISSUE records: real defects.
