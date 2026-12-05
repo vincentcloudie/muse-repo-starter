@@ -10,7 +10,6 @@ This repository holds generic layout only. Nothing about a specific team, accoun
 2. Replace this README with your project's own: what it is, how to set up and run it.
 3. Fill in the summary at the top of `AGENTS.md`.
 4. Write the first entry in `CONTINUATION.md` and `CHANGELOG.md`.
-5. If a profile in `profiles/` fits your stack, apply it, then delete `profiles/`.
 
 ## Layout
 
@@ -20,19 +19,10 @@ This repository holds generic layout only. Nothing about a specific team, accoun
 ├── AGENTS.md         for agents: plain summary, authority order, boundaries
 ├── CONTINUATION.md   where things stand now and what is next
 ├── CHANGELOG.md      history, newest first
-├── WORKFLOWS.md      table of workflow IDs and their trigger words
+├── WORKFLOWS.md      workflow IDs and their trigger words
 ├── manifest.csv      list of files in asset/
-├── agents/
-│   ├── governance/   the rules
-│   ├── workflows/    the steps, one file per workflow ID
-│   ├── records/      adrs/ roadmaps/ analyses/ audits/ contracts/ constraints/ evidence/
-│   ├── deferred/     DEF- records: not done yet, and why
-│   ├── issues/       ISSUE- records: real defects
-│   └── templates/    blank forms for the records above
+├── agents/records/   decisions, plans and studies, one file each
 ├── docs/             how the current system works
-├── tests/            checks
-├── tools/            helper scripts for working on the repo
-├── config/           settings files
 ├── {project folders} the project's own code and small data
 └── asset/ download/ output/ bin/ tmp/     not in git
 ```
@@ -52,9 +42,9 @@ The test: could I delete this folder and lose nothing? If yes, it is not `asset/
 
 `manifest.csv` lists every file in `asset/` (path, size in bytes, sha256), so a copy kept elsewhere can be checked for completeness.
 
-## Scale by need
+## When the project grows
 
-The root files, `docs/` and the `agents/` folders exist from day one. `agents/` subfolders stay empty until there is something real to record. `tests/`, `tools/` and `config/` fill up when the project has them.
+Add `tests/`, `tools/` and `config/` when there is something to put in them. If records pile up, split `agents/records/` into one folder per type.
 
 ## Status
 

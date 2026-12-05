@@ -18,7 +18,7 @@ On a cold start read `AGENTS.md`, `CONTINUATION.md`, `WORKFLOWS.md`, then only t
 When two things disagree, the higher one wins:
 
 1. the owner's current explicit instruction
-2. accepted records in `agents/governance/` and `agents/records/`
+2. accepted records in `agents/records/`
 3. the code and configuration
 4. the active roadmap
 5. analyses, audits and evidence
@@ -37,8 +37,8 @@ Report a conflict. Do not resolve it silently.
 
 ## Results
 
-Report every check with exactly one of `PASS`, `FAIL`, `DEFERRED`, `NOT_RUN`. Finished code is not a passed check. Something that could not be tested here is `DEFERRED` with a `DEF-` record. Something that failed is an `ISSUE-` record, never a deferral. Never invent a result.
+Report every check with exactly one of `PASS`, `FAIL`, `DEFERRED`, `NOT_RUN`. Finished code is not a passed check. Something that could not be tested here is `DEFERRED`; note it in `CONTINUATION.md`. Something that failed is a `FAIL`, never a deferral. Never invent a result.
 
 ## Records
 
-See `agents/governance/records.md` before creating or replacing a record.
+See `agents/records/README.md` before creating or replacing a record.
